@@ -1,0 +1,13 @@
+model:
+  name_or_path: outputs/grpo/final
+  torch_dtype: bfloat16
+  trust_remote_code: true
+
+data:
+  eval_file: data/ceval_law.jsonl
+  question_field: question
+  answer_field: answer
+  max_new_tokens: 8
+
+output:
+  prediction_file: outputs/eval/ceval_predictions.jsonl
